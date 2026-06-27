@@ -1,0 +1,23 @@
+EGS salary vacation calculator
+
+html+css+js project
+
+nice html page.
+
+month selector
+hard code Armenia's holidays and show in calendar.
+
+show count of working day when selecting a month and count of sat-sun, holidays and sum of all non working days.
+
+i want to have count of each months working and non working days.
+
+add an entry text box for salary as number, number of planned vacation days in number, amount of pre paid as number.
+then show these details:
+1- pre paid for each vacation day
+2- amount of diff, this is calculated as: ((salary / number of working days) - pre paid for each vacation day) * number of vac days.
+
+
+add another input beside 'Pre-paid amount' as for 1 day or st like that, equal to Pre-paid amount/number of vacation days.
+if editing this input update Pre-paid amount (multiple to number of days), if updating Pre-paid amount update this one (divide)
+add to 'Whole year overview' table this column:
+1- vac: put 0 if no salary and prepaid is indicated, or put diff for 1 day vacation for each month, for 1 day vacation. calculate

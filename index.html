@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EGS Salary Vacation Calculator — Armenia</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1>EGS Salary Vacation Calculator</h1>
+      <p class="app__subtitle">Working &amp; non-working days for Armenia 🇦🇲</p>
+    </header>
+
+    <section class="controls">
+      <label class="control">
+        <span>Month</span>
+        <select id="monthSelect"></select>
+      </label>
+      <label class="control">
+        <span>Year</span>
+        <select id="yearSelect"></select>
+      </label>
+    </section>
+
+    <section class="summary" id="summary" aria-live="polite"></section>
+
+    <section class="vacation">
+      <h2>Vacation pay</h2>
+      <div class="vacation__inputs">
+        <label class="control">
+          <span>Salary</span>
+          <input type="number" id="salaryInput" min="0" step="any" placeholder="0" />
+        </label>
+        <label class="control">
+          <span>Planned vacation days</span>
+          <input type="number" id="vacDaysInput" min="0" step="any" placeholder="0" />
+        </label>
+        <label class="control">
+          <span>Pre-paid amount</span>
+          <input type="number" id="prePaidInput" min="0" step="any" placeholder="0" />
+        </label>
+        <label class="control">
+          <span>Pre-paid per 1 day</span>
+          <input type="number" id="prePaidPerDayInput" min="0" step="any" placeholder="0" />
+        </label>
+      </div>
+      <div class="vacation__results" id="vacationResults" aria-live="polite"></div>
+    </section>
+
+    <section class="calendar-wrap">
+      <h2 id="calendarTitle"></h2>
+      <div class="calendar" id="calendar"></div>
+      <ul class="legend">
+        <li><span class="swatch swatch--weekend"></span> Weekend</li>
+        <li><span class="swatch swatch--holiday"></span> Holiday</li>
+        <li><span class="swatch swatch--today"></span> Today</li>
+      </ul>
+      <ul class="holiday-list" id="holidayList"></ul>
+    </section>
+
+    <section class="year-table-wrap">
+      <h2>Whole year overview</h2>
+      <table class="year-table">
+        <thead>
+          <tr>
+            <th>Month</th>
+            <th>Total days</th>
+            <th>Working</th>
+            <th>Weekend (Sat–Sun)</th>
+            <th>Holidays</th>
+            <th>Non-working</th>
+            <th>Vac (1 day diff)</th>
+          </tr>
+        </thead>
+        <tbody id="yearTableBody"></tbody>
+        <tfoot id="yearTableFoot"></tfoot>
+      </table>
+    </section>
+  </main>
+
+  <script src="holidays.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
